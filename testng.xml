@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel = "tests" name="All Test Suite">
+    <Listeners>
+        <Listener class="selenium_pom.TestComponent.Listeners"/>
+    </Listeners>
+    <test verbose="2" preserve-order="true" name="Negative Test Cases">
+        <classes>
+            <class name="selenium_pom.TestComponent.ErrorValidationTest"/>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="UserData">
+        <classes>
+            <class name="selenium_pom.TestComponent.UserDataTest"/>
+        </classes>
+</test>
+</suite>
